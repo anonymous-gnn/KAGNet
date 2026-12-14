@@ -74,7 +74,7 @@ names as above: `CPDB, STRING, MULTINET, PCNet, IRefIndex, IRefIndex_2015`.
 Install with:
 
 ```bash
-git clone https://github.com/daothu2023/KAGNet.git
+git clone https://github.com/anonymous-gnn/KAGNet.git
 cd KAGNet
 pip install -r requirements.txt
 ```
